@@ -1,0 +1,5 @@
+streamlit>=1.37
+pymysql>=1.1
+pandas>=2.0
+plotly>=5.20
+tomli>=2.0; python_version < "3.11"

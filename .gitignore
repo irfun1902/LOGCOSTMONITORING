@@ -1,0 +1,5 @@
+.streamlit/secrets.toml
+storage/invoices/*
+!storage/invoices/.gitkeep
+__pycache__/
+.venv/
